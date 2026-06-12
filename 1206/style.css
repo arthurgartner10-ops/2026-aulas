@@ -1,0 +1,19 @@
+h1{color:rgb(62, 136, 111);}
+p{color:rebeccapurple;}
+body {background-color: blanchedalmond;}
+#p1{color:black;}
+#p2 {color: black;
+background-color: aqua;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-size: 20px;}
+#p3 {color: blueviolet;
+background-color: black;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-size:xx-large;}
+
+.paragrafo {
+    text-align:center;
+}
+h2 {color:magenta;
+font-family: 'Times New Roman', Times, serif;
+font-size: x-large;}
